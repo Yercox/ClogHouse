@@ -1,65 +1,53 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Encuesta de satisfacción | ClogHouse - Tienda de Crocs</title>
-  <link rel="icon" type="image/png" href="imagenes/favicon.jpg">
-</head>
-<body>
+<meta charset="utf-8"/>
+<title>Encuesta de satisfacción | ClogHouse - Tienda de Crocs</title>
 
-  <header id="arriba">
-    <h1>ClogHouse - Tienda virtual de Crocs</h1>
-    <p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
-    <p><strong>Integrantes:</strong> Jean Yugsi y Dayana Chavarria</p>
-  </header>
-  <nav>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="catalogo.html">Catálogo</a></li>
-      <li><a href="facturacion.html">Facturación</a></li>
-      <li><a href="galeria.html">Galería de modelos</a></li>
-      <li><a href="encuestas.html">Encuesta de satisfacción</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-      <li><a href="conocenos.html">Conoce a la dueña</a></li>
-    </ul>
-  </nav>
-  <hr>
-  <main>
-    <h2>Encuesta de satisfacción</h2>
-    <p>Califica de <strong>1</strong> (muy mala) a <strong>5</strong> (excelente).</p>
-    <form action="gracias.html" method="get">
-      <table border="1">
-        <caption>Tabla 3. Calificación del servicio</caption>
-        <thead>
-          <tr><th>Aspecto</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
-        </thead>
-        <tbody>
-        <tr><th scope="row">Atención del personal</th><td><input type="radio" name="atencion" value="1" aria-label="Atención del personal: 1" required></td><td><input type="radio" name="atencion" value="2" aria-label="Atención del personal: 2" required></td><td><input type="radio" name="atencion" value="3" aria-label="Atención del personal: 3" required></td><td><input type="radio" name="atencion" value="4" aria-label="Atención del personal: 4" required></td><td><input type="radio" name="atencion" value="5" aria-label="Atención del personal: 5" required></td></tr>
-        <tr><th scope="row">Calidad del producto</th><td><input type="radio" name="calidad" value="1" aria-label="Calidad del producto: 1" required></td><td><input type="radio" name="calidad" value="2" aria-label="Calidad del producto: 2" required></td><td><input type="radio" name="calidad" value="3" aria-label="Calidad del producto: 3" required></td><td><input type="radio" name="calidad" value="4" aria-label="Calidad del producto: 4" required></td><td><input type="radio" name="calidad" value="5" aria-label="Calidad del producto: 5" required></td></tr>
-        <tr><th scope="row">Facilidad para comprar en la página</th><td><input type="radio" name="facilidad" value="1" aria-label="Facilidad para comprar en la página: 1" required></td><td><input type="radio" name="facilidad" value="2" aria-label="Facilidad para comprar en la página: 2" required></td><td><input type="radio" name="facilidad" value="3" aria-label="Facilidad para comprar en la página: 3" required></td><td><input type="radio" name="facilidad" value="4" aria-label="Facilidad para comprar en la página: 4" required></td><td><input type="radio" name="facilidad" value="5" aria-label="Facilidad para comprar en la página: 5" required></td></tr>
-        <tr><th scope="row">Precio frente a lo que recibes</th><td><input type="radio" name="precio" value="1" aria-label="Precio frente a lo que recibes: 1" required></td><td><input type="radio" name="precio" value="2" aria-label="Precio frente a lo que recibes: 2" required></td><td><input type="radio" name="precio" value="3" aria-label="Precio frente a lo que recibes: 3" required></td><td><input type="radio" name="precio" value="4" aria-label="Precio frente a lo que recibes: 4" required></td><td><input type="radio" name="precio" value="5" aria-label="Precio frente a lo que recibes: 5" required></td></tr>
-        </tbody>
-      </table>
-
-      <p><label for="recomienda">¿Nos recomendarías a un amigo?</label><br>
-      <select id="recomienda" name="recomienda" required>
-        <option value="">-- Elige una opción --</option>
-        <option>Sí, claro</option>
-        <option>Tal vez</option>
-        <option>No</option>
-      </select></p>
-
-      <p><label for="comentarios">Comentarios (opcional):</label><br>
-      <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea></p>
-
-      <p><button type="submit">Enviar encuesta</button></p>
-    </form>
-  </main>
-  <hr>
-  <p><a href="galeria.html">&larr; Anterior: Galería de modelos</a> | <a href="index.html">Volver al inicio</a> | <a href="contacto.html">Siguiente: Contacto &rarr;</a> | <a href="#arriba">&uarr; Subir</a></p>
-  <footer>
-    <p><small>Proyecto académico: tienda simulada. Jean Yugsi y Dayana Chavarria - ESPE Sede Santo Domingo.</small></p>
-  </footer>
-
-</body>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Encuesta de satisfacción de ClogHouse." name="description"/>
+<meta content="#14301F" name="theme-color"/>
+<link href="../imagenes/favicon.jpg" rel="icon" type="image/jpeg"/>
+<link href="../css/styles.css" rel="stylesheet"/></head>
+<body><header class="encabezado" id="arriba">
+<a class="logo" href="../index.html"><img alt="" height="44" src="../imagenes/logo-128.jpg" width="44"/><span>ClogHouse</span></a>
+<input aria-label="Abrir o cerrar el menú" id="menu" type="checkbox"/>
+<label aria-hidden="true" class="hamburguesa" for="menu"><svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></label>
+<nav aria-label="Menú principal" class="principal"><ul><li><a href="../index.html">Inicio</a></li><li><a href="catalogo.html">Catálogo</a></li><li><a href="facturacion.html">Facturación</a></li><li><a href="galeria.html">Galería de modelos</a></li><li><a aria-current="page" href="encuestas.html">Encuesta de satisfacción</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="conocenos.html">Conoce a la dueña</a></li></ul></nav>
+</header>
+<div class="cabecera-pagina">
+<h1>ClogHouse - Tienda virtual de Crocs</h1>
+<p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
+<p><strong>Autor:</strong> Jean Yugsi</p>
+</div>
+<main>
+<h2>Encuesta de satisfacción</h2>
+<p>Califica de <strong>1</strong> (muy mala) a <strong>5</strong> (excelente).</p>
+<form action="gracias.html" class="formulario-ancho" method="get">
+<table class="tabla-encuesta">
+<caption>Tabla 3. Calificación del servicio</caption>
+<thead>
+<tr><th>Aspecto</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Atención del personal</th><td><input aria-label="Atención del personal: 1" name="atencion" required="" type="radio" value="1"/></td><td><input aria-label="Atención del personal: 2" name="atencion" required="" type="radio" value="2"/></td><td><input aria-label="Atención del personal: 3" name="atencion" required="" type="radio" value="3"/></td><td><input aria-label="Atención del personal: 4" name="atencion" required="" type="radio" value="4"/></td><td><input aria-label="Atención del personal: 5" name="atencion" required="" type="radio" value="5"/></td></tr>
+<tr><th scope="row">Calidad del producto</th><td><input aria-label="Calidad del producto: 1" name="calidad" required="" type="radio" value="1"/></td><td><input aria-label="Calidad del producto: 2" name="calidad" required="" type="radio" value="2"/></td><td><input aria-label="Calidad del producto: 3" name="calidad" required="" type="radio" value="3"/></td><td><input aria-label="Calidad del producto: 4" name="calidad" required="" type="radio" value="4"/></td><td><input aria-label="Calidad del producto: 5" name="calidad" required="" type="radio" value="5"/></td></tr>
+<tr><th scope="row">Facilidad para comprar en la página</th><td><input aria-label="Facilidad para comprar en la página: 1" name="facilidad" required="" type="radio" value="1"/></td><td><input aria-label="Facilidad para comprar en la página: 2" name="facilidad" required="" type="radio" value="2"/></td><td><input aria-label="Facilidad para comprar en la página: 3" name="facilidad" required="" type="radio" value="3"/></td><td><input aria-label="Facilidad para comprar en la página: 4" name="facilidad" required="" type="radio" value="4"/></td><td><input aria-label="Facilidad para comprar en la página: 5" name="facilidad" required="" type="radio" value="5"/></td></tr>
+<tr><th scope="row">Precio frente a lo que recibes</th><td><input aria-label="Precio frente a lo que recibes: 1" name="precio" required="" type="radio" value="1"/></td><td><input aria-label="Precio frente a lo que recibes: 2" name="precio" required="" type="radio" value="2"/></td><td><input aria-label="Precio frente a lo que recibes: 3" name="precio" required="" type="radio" value="3"/></td><td><input aria-label="Precio frente a lo que recibes: 4" name="precio" required="" type="radio" value="4"/></td><td><input aria-label="Precio frente a lo que recibes: 5" name="precio" required="" type="radio" value="5"/></td></tr>
+</tbody>
+</table>
+<p><label for="recomienda">¿Nos recomendarías a un amigo?</label>
+<select id="recomienda" name="recomienda" required="">
+<option value="">-- Elige una opción --</option>
+<option>Sí, claro</option>
+<option>Tal vez</option>
+<option>No</option>
+</select></p>
+<p><label for="comentarios">Comentarios (opcional):</label>
+<textarea id="comentarios" name="comentarios" rows="4"></textarea></p>
+<p class="acciones-form"><button type="submit">Enviar encuesta</button></p>
+</form>
+</main>
+<nav aria-label="Navegación entre páginas" class="paginador"><a href="galeria.html">‹ Anterior: Galería de modelos</a><a href="../index.html">Volver al inicio</a><a href="contacto.html">Siguiente: Contacto ›</a><a href="#arriba">↑ Subir</a></nav>
+<footer><p><small>Proyecto académico: tienda simulada. Jean Yugsi - ESPE Sede Santo Domingo.</small></p></footer></body>
 </html>
