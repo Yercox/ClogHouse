@@ -1,67 +1,57 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Galería de modelos | ClogHouse - Tienda de Crocs</title>
-  <link rel="icon" type="image/png" href="imagenes/favicon.jpg">
-</head>
-<body>
+<meta charset="utf-8"/>
+<title>Galería de modelos | ClogHouse - Tienda de Crocs</title>
 
-  <header id="arriba">
-    <h1>ClogHouse - Tienda virtual de Crocs</h1>
-    <p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
-    <p><strong>Integrantes:</strong> Jean Yugsi y Dayana Chavarria</p>
-  </header>
-  <nav>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="catalogo.html">Catálogo</a></li>
-      <li><a href="facturacion.html">Facturación</a></li>
-      <li><a href="galeria.html">Galería de modelos</a></li>
-      <li><a href="encuestas.html">Encuesta de satisfacción</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-      <li><a href="conocenos.html">Conoce a la dueña</a></li>
-    </ul>
-  </nav>
-  <hr>
-  <main>
-    <h2>Galería de modelos</h2>
-    <p>Fotos de nuestros modelos. Para cambiar una imagen, reemplaza el archivo dentro de la carpeta <code>imagenes/</code> con el mismo nombre.</p>
-    <section>
-      <figure>
-        <img src="imagenes/modelo-1.jpg" alt="Foto del modelo Classic Clog" width="250" height="250">
-        <figcaption>Classic Clog</figcaption>
-      </figure>
-      <figure>
-        <img src="imagenes/modelo-2.jpg" alt="Foto del modelo Classic Platform" width="250" height="250">
-        <figcaption>Classic Platform</figcaption>
-      </figure>
-      <figure>
-        <img src="imagenes/modelo-3.jpg" alt="Foto del modelo Echo Clog" width="250" height="250">
-        <figcaption>Echo Clog</figcaption>
-      </figure>
-      <figure>
-        <img src="imagenes/modelo-4.jpg" alt="Foto del modelo Crocband Clog" width="250" height="250">
-        <figcaption>Crocband Clog</figcaption>
-      </figure>
-    </section>
-
-    <h3>Subir una foto nueva</h3>
-    <form action="gracias.html" method="post" enctype="multipart/form-data">
-      <p><label for="nombre-modelo">Nombre del modelo:</label><br>
-      <input type="text" id="nombre-modelo" name="nombre-modelo" required></p>
-      <p><label for="foto">Foto (JPG, PNG o WEBP):</label><br>
-      <input type="file" id="foto" name="foto" accept="image/*" multiple required></p>
-      <p><label for="descripcion-foto">Descripción:</label><br>
-      <textarea id="descripcion-foto" name="descripcion-foto" rows="3" cols="40"></textarea></p>
-      <p><button type="submit">Cargar foto</button></p>
-    </form>
-  </main>
-  <hr>
-  <p><a href="facturacion.html">&larr; Anterior: Facturación</a> | <a href="index.html">Volver al inicio</a> | <a href="encuestas.html">Siguiente: Encuesta de satisfacción &rarr;</a> | <a href="#arriba">&uarr; Subir</a></p>
-  <footer>
-    <p><small>Proyecto académico: tienda simulada. Jean Yugsi y Dayana Chavarria - ESPE Sede Santo Domingo.</small></p>
-  </footer>
-
-</body>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Galería de fotografías de los modelos Crocs de ClogHouse." name="description"/>
+<meta content="#14301F" name="theme-color"/>
+<link href="../imagenes/favicon.jpg" rel="icon" type="image/jpeg"/>
+<link href="../css/styles.css" rel="stylesheet"/></head>
+<body><header class="encabezado" id="arriba">
+<a class="logo" href="../index.html"><img alt="" height="44" src="../imagenes/logo-128.jpg" width="44"/><span>ClogHouse</span></a>
+<input aria-label="Abrir o cerrar el menú" id="menu" type="checkbox"/>
+<label aria-hidden="true" class="hamburguesa" for="menu"><svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></label>
+<nav aria-label="Menú principal" class="principal"><ul><li><a href="../index.html">Inicio</a></li><li><a href="catalogo.html">Catálogo</a></li><li><a href="facturacion.html">Facturación</a></li><li><a aria-current="page" href="galeria.html">Galería de modelos</a></li><li><a href="encuestas.html">Encuesta de satisfacción</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="conocenos.html">Conoce a la dueña</a></li></ul></nav>
+</header>
+<div class="cabecera-pagina">
+<h1>ClogHouse - Tienda virtual de Crocs</h1>
+<p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
+<p><strong>Autor:</strong> Jean Yugsi</p>
+</div>
+<main>
+<h2>Galería de modelos</h2>
+<p>Fotos de nuestros modelos. Para cambiar una imagen, reemplaza el archivo dentro de la carpeta <code>imagenes/</code> con el mismo nombre.</p>
+<section class="galeria">
+<figure>
+<img alt="Foto del modelo Classic Clog" height="250" src="../imagenes/modelo-1.jpg" width="250"/>
+<figcaption>Classic Clog</figcaption>
+</figure>
+<figure>
+<img alt="Foto del modelo Classic Platform" height="250" src="../imagenes/modelo-2.jpg" width="250"/>
+<figcaption>Classic Platform</figcaption>
+</figure>
+<figure>
+<img alt="Foto del modelo Echo Clog" height="250" src="../imagenes/modelo-3.jpg" width="250"/>
+<figcaption>Echo Clog</figcaption>
+</figure>
+<figure>
+<img alt="Foto del modelo Crocband Clog" height="250" src="../imagenes/modelo-4.jpg" width="250"/>
+<figcaption>Crocband Clog</figcaption>
+</figure>
+</section>
+<h3>Subir una foto nueva</h3>
+<form action="gracias.html" class="formulario-ancho" enctype="multipart/form-data" method="post">
+<p><label for="nombre-modelo">Nombre del modelo:</label>
+<input id="nombre-modelo" name="nombre-modelo" required="" type="text"/></p>
+<p><label for="foto">Foto (JPG, PNG o WEBP):</label>
+<input accept="image/*" id="foto" multiple="" name="foto" required="" type="file"/></p>
+<p><label for="descripcion-foto">Descripción:</label>
+<textarea id="descripcion-foto" name="descripcion-foto" rows="3"></textarea></p>
+<p class="acciones-form"><button type="submit">Cargar foto</button></p>
+</form>
+</main>
+<nav aria-label="Navegación entre páginas" class="paginador"><a href="facturacion.html">‹ Anterior: Facturación</a><a href="../index.html">Volver al inicio</a><a href="encuestas.html">Siguiente: Encuesta de satisfacción ›</a><a href="#arriba">↑ Subir</a></nav>
+<footer><p><small>Proyecto académico: tienda simulada. Jean Yugsi - ESPE Sede Santo Domingo.</small></p></footer></body>
 </html>
