@@ -1,56 +1,47 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Catálogo | ClogHouse - Tienda de Crocs</title>
-  <link rel="icon" type="image/png" href="imagenes/favicon.jpg">
-</head>
-<body>
+<meta charset="utf-8"/>
+<title>Catálogo | ClogHouse - Tienda de Crocs</title>
 
-  <header id="arriba">
-    <h1>ClogHouse - Tienda virtual de Crocs</h1>
-    <p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
-    <p><strong>Integrantes:</strong> Jean Yugsi y Dayana Chavarria</p>
-  </header>
-  <nav>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="catalogo.html">Catálogo</a></li>
-      <li><a href="facturacion.html">Facturación</a></li>
-      <li><a href="galeria.html">Galería de modelos</a></li>
-      <li><a href="encuestas.html">Encuesta de satisfacción</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-      <li><a href="conocenos.html">Conoce a la dueña</a></li>
-    </ul>
-  </nav>
-  <hr>
-  <main>
-    <h2>Catálogo de modelos</h2>
-    <p>Cada modelo tiene un <strong>código</strong>. Puedes usarlo en la sección de <a href="facturacion.html">Facturación</a> para comprar más rápido.</p>
-    <table border="1">
-      <caption>Tabla 1. Modelos disponibles en ClogHouse (precios de ejemplo)</caption>
-      <thead>
-        <tr><th>Código</th><th>Modelo</th><th>Color base</th><th>Precio</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>CR-101</td><td>Classic Clog</td><td>Rosa</td><td>$59.99</td></tr>
-        <tr><td>CR-102</td><td>Classic Platform</td><td>Celeste</td><td>$74.99</td></tr>
-        <tr><td>CR-103</td><td>Echo Clog</td><td>Verde</td><td>$79.99</td></tr>
-        <tr><td>CR-104</td><td>Crocband Clog</td><td>Amarillo</td><td>$64.99</td></tr>
-        <tr><td>CR-105</td><td>Literide 360 Clog</td><td>Verde azulado</td><td>$84.99</td></tr>
-        <tr><td>CR-106</td><td>Bayaband Clog</td><td>Naranja</td><td>$69.99</td></tr>
-        <tr><td>CR-107</td><td>Classic Kids</td><td>Morado</td><td>$44.99</td></tr>
-        <tr><td>CR-108</td><td>Brooklyn Sandal</td><td>Negro</td><td>$69.99</td></tr>
-      </tbody>
-    </table>
-    <p><small>Los precios no incluyen IVA.</small></p>
-    <p><a href="facturacion.html">Ir a comprar</a></p>
-  </main>
-  <hr>
-  <p><a href="index.html">&larr; Anterior: Inicio</a> | <a href="index.html">Volver al inicio</a> | <a href="facturacion.html">Siguiente: Facturación &rarr;</a> | <a href="#arriba">&uarr; Subir</a></p>
-  <footer>
-    <p><small>Proyecto académico: tienda simulada. Jean Yugsi y Dayana Chavarria - ESPE Sede Santo Domingo.</small></p>
-  </footer>
-
-</body>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Catálogo de modelos Crocs de ClogHouse con código, color y precio." name="description"/>
+<meta content="#14301F" name="theme-color"/>
+<link href="../imagenes/favicon.jpg" rel="icon" type="image/jpeg"/>
+<link href="../css/styles.css" rel="stylesheet"/></head>
+<body><header class="encabezado" id="arriba">
+<a class="logo" href="../index.html"><img alt="" height="44" src="../imagenes/logo-128.jpg" width="44"/><span>ClogHouse</span></a>
+<input aria-label="Abrir o cerrar el menú" id="menu" type="checkbox"/>
+<label aria-hidden="true" class="hamburguesa" for="menu"><svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></label>
+<nav aria-label="Menú principal" class="principal"><ul><li><a href="../index.html">Inicio</a></li><li><a aria-current="page" href="catalogo.html">Catálogo</a></li><li><a href="facturacion.html">Facturación</a></li><li><a href="galeria.html">Galería de modelos</a></li><li><a href="encuestas.html">Encuesta de satisfacción</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="conocenos.html">Conoce a la dueña</a></li></ul></nav>
+</header>
+<div class="cabecera-pagina">
+<h1>ClogHouse - Tienda virtual de Crocs</h1>
+<p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
+<p><strong>Autor:</strong> Jean Yugsi</p>
+</div>
+<main>
+<h2>Catálogo de modelos</h2>
+<p>Cada modelo tiene un <strong>código</strong>. Puedes usarlo en la sección de <a href="facturacion.html">Facturación</a> para comprar más rápido.</p>
+<table class="tabla-apilada tabla-modelos">
+<caption>Tabla 1. Modelos disponibles en ClogHouse (precios de ejemplo)</caption>
+<thead>
+<tr><th>Código</th><th>Modelo</th><th>Color base</th><th>Precio</th></tr>
+</thead>
+<tbody>
+<tr><td data-label="Código">CR-101</td><td data-label="Modelo">Classic Clog</td><td data-label="Color base">Rosa</td><td class="precio" data-label="Precio">$59.99</td></tr>
+<tr><td data-label="Código">CR-102</td><td data-label="Modelo">Classic Platform</td><td data-label="Color base">Celeste</td><td class="precio" data-label="Precio">$74.99</td></tr>
+<tr><td data-label="Código">CR-103</td><td data-label="Modelo">Echo Clog</td><td data-label="Color base">Verde</td><td class="precio" data-label="Precio">$79.99</td></tr>
+<tr><td data-label="Código">CR-104</td><td data-label="Modelo">Crocband Clog</td><td data-label="Color base">Amarillo</td><td class="precio" data-label="Precio">$64.99</td></tr>
+<tr><td data-label="Código">CR-105</td><td data-label="Modelo">Literide 360 Clog</td><td data-label="Color base">Verde azulado</td><td class="precio" data-label="Precio">$84.99</td></tr>
+<tr><td data-label="Código">CR-106</td><td data-label="Modelo">Bayaband Clog</td><td data-label="Color base">Naranja</td><td class="precio" data-label="Precio">$69.99</td></tr>
+<tr><td data-label="Código">CR-107</td><td data-label="Modelo">Classic Kids</td><td data-label="Color base">Morado</td><td class="precio" data-label="Precio">$44.99</td></tr>
+<tr><td data-label="Código">CR-108</td><td data-label="Modelo">Brooklyn Sandal</td><td data-label="Color base">Negro</td><td class="precio" data-label="Precio">$69.99</td></tr>
+</tbody>
+</table>
+<p><small>Los precios no incluyen IVA.</small></p>
+<p class="acciones"><a class="boton" href="facturacion.html">Ir a comprar</a></p>
+</main>
+<nav aria-label="Navegación entre páginas" class="paginador"><a href="../index.html">‹ Anterior: Inicio</a><a href="../index.html">Volver al inicio</a><a href="facturacion.html">Siguiente: Facturación ›</a><a href="#arriba">↑ Subir</a></nav>
+<footer><p><small>Proyecto académico: tienda simulada. Jean Yugsi - ESPE Sede Santo Domingo.</small></p></footer></body>
 </html>
