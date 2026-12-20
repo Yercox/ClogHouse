@@ -1,65 +1,52 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Inicio | ClogHouse - Tienda de Crocs</title>
-   <link rel="icon" type="image/png" href="imagenes/favicon.jpg">
-</head>
-<body>
+<meta charset="utf-8"/>
+<title>Inicio | ClogHouse - Tienda de Crocs</title>
 
-  <header id="arriba">
-    <h1>ClogHouse - Tienda virtual de Crocs</h1>
-    <p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
-    <p><strong>Integrantes:</strong> Jean Yugsi y Dayana Chavarria</p>
-  </header>
-  <nav>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="catalogo.html">Catálogo</a></li>
-      <li><a href="facturacion.html">Facturación</a></li>
-      <li><a href="galeria.html">Galería de modelos</a></li>
-      <li><a href="encuestas.html">Encuesta de satisfacción</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-      <li><a href="conocenos.html">Conoce a la dueña</a></li>
-    </ul>
-  </nav>
-  <hr>
-  <main>
-    <h2>Bienvenido a ClogHouse</h2>
-    <img src="imagenes/logo-crocs.png" alt="Logo de ClogHouse" width="200" height="200">
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ClogHouse: tienda virtual de calzado Crocs. Elige tu modelo, genera tu factura y deja tu opinión." name="description"/>
+<meta content="#14301F" name="theme-color"/>
+<link href="imagenes/favicon.jpg" rel="icon" type="image/jpeg"/>
+<link href="css/styles.css" rel="stylesheet"/></head>
+<body><header class="encabezado" id="arriba">
+<a class="logo" href="index.html"><img alt="" height="44" src="imagenes/logo-128.jpg" width="44"/><span>ClogHouse</span></a>
+<input aria-label="Abrir o cerrar el menú" id="menu" type="checkbox"/>
+<label aria-hidden="true" class="hamburguesa" for="menu"><svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></label>
+<nav aria-label="Menú principal" class="principal"><ul><li><a aria-current="page" href="index.html">Inicio</a></li><li><a href="pages/catalogo.html">Catálogo</a></li><li><a href="pages/facturacion.html">Facturación</a></li><li><a href="pages/galeria.html">Galería de modelos</a></li><li><a href="pages/encuestas.html">Encuesta de satisfacción</a></li><li><a href="pages/contacto.html">Contacto</a></li><li><a href="pages/conocenos.html">Conoce a la dueña</a></li></ul></nav>
+</header>
+<div class="cabecera-pagina">
+<h1>ClogHouse - Tienda virtual de Crocs</h1>
+<p>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</p>
+<p><strong>Autor:</strong> Jean Yugsi</p>
+</div>
+<main><section class="hero"><div><h2>Bienvenido a ClogHouse</h2><p>¡Hola! En <strong>ClogHouse</strong> vendemos <em>Crocs</em> para todos los gustos: clásicas, de plataforma, deportivas y para niños. Esta página simula una tienda virtual donde puedes <mark>elegir tu modelo, generar tu factura y dejarnos tu opinión</mark>.</p><p><small>Unidad 1: sitio construido solo con HTML. Unidad 2: estilos CSS con enfoque Mobile First.</small></p><p class="acciones"><a class="boton" href="pages/catalogo.html">Ver catálogo</a> <a class="boton boton-claro" href="pages/facturacion.html">Comprar ahora</a></p></div><img alt="Logo de Crocs" height="200" src="imagenes/logo-crocs.png" width="200"/></section>
 
-    <h3>Presentación</h3>
-    <p>¡Hola! En <strong>ClogHouse</strong> vendemos <em>Crocs</em> para todos los gustos: clásicas, de plataforma, deportivas y para niños. Esta página simula una tienda virtual donde puedes <mark>elegir tu modelo, generar tu factura y dejarnos tu opinión</mark>.</p>
-    <p><small>Este sitio fue construido solo con HTML como parte del proyecto de la materia.</small></p>
 
-    <h3>Datos del proyecto</h3>
-    <dl>
-      <dt>Título</dt><dd>ClogHouse - Tienda virtual de Crocs</dd>
-      <dt>Universidad</dt><dd>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</dd>
-      <dt>Integrantes</dt><dd>Jean Yugsi y Dayana Chavarria</dd>
-    </dl>
 
-    <h3 id="que-encontraras">¿Qué encontrarás en este sitio?</h3>
-    <ul>
-      <li><a href="catalogo.html">Catálogo</a>: lista de modelos con su código, color y precio.</li>
-      <li><a href="facturacion.html">Facturación</a>: formulario para registrar al cliente y su compra, por lista o por código.</li>
-      <li><a href="galeria.html">Galería de modelos</a>: fotos de los modelos y formulario para cargar nuevas imágenes.</li>
-      <li><a href="encuestas.html">Encuesta de satisfacción</a>: cuéntanos cómo fue tu experiencia.</li>
-      <li><a href="contacto.html">Contacto</a>: formulario y datos de la tienda.</li>
-      <li><a href="conocenos.html">Conoce a la dueña</a>: presentación de la dueña o subgerente.</li>
-    </ul>
 
-    <h3>Enlaces externos</h3>
-    <ul>
-      <li><a href="https://www.espe.edu.ec/" target="_blank" rel="noopener">Universidad de las Fuerzas Armadas ESPE</a></li>
-      <li><a href="https://www.crocs.com/" target="_blank" rel="noopener">Sitio oficial de Crocs</a></li>
-    </ul>
-  </main>
-  <hr>
-  <p><a href="index.html">Volver al inicio</a> | <a href="catalogo.html">Siguiente: Catálogo &rarr;</a> | <a href="#arriba">&uarr; Subir</a></p>
-  <footer>
-    <p><small>Proyecto académico: tienda simulada. Jean Yugsi y Dayana Chavarria - ESPE Sede Santo Domingo.</small></p>
-  </footer>
 
-</body>
+<h2>Datos del proyecto</h2>
+<dl class="tarjeta-datos">
+<dt>Título</dt><dd>ClogHouse - Tienda virtual de Crocs</dd>
+<dt>Universidad</dt><dd>Universidad de las Fuerzas Armadas ESPE - Sede Santo Domingo</dd>
+<dt>Autor</dt><dd>Jean Yugsi</dd>
+</dl>
+<h2 id="que-encontraras">¿Qué encontrarás en este sitio?</h2>
+<ul>
+<li><a href="pages/catalogo.html">Catálogo</a>: lista de modelos con su código, color y precio.</li>
+<li><a href="pages/facturacion.html">Facturación</a>: formulario para registrar al cliente y su compra, por lista o por código.</li>
+<li><a href="pages/galeria.html">Galería de modelos</a>: fotos de los modelos y formulario para cargar nuevas imágenes.</li>
+<li><a href="pages/encuestas.html">Encuesta de satisfacción</a>: cuéntanos cómo fue tu experiencia.</li>
+<li><a href="pages/contacto.html">Contacto</a>: formulario y datos de la tienda.</li>
+<li><a href="pages/conocenos.html">Conoce a la dueña</a>: presentación de la gerente, su misión y su visión.</li>
+</ul>
+<h2>Enlaces externos</h2>
+<ul>
+<li><a href="https://www.espe.edu.ec/" rel="noopener" target="_blank">Universidad de las Fuerzas Armadas ESPE</a></li>
+<li><a href="https://www.crocs.com/" rel="noopener" target="_blank">Sitio oficial de Crocs</a></li>
+</ul>
+</main>
+<nav aria-label="Navegación entre páginas" class="paginador"><a href="index.html">Volver al inicio</a><a href="pages/catalogo.html">Siguiente: Catálogo ›</a><a href="#arriba">↑ Subir</a></nav>
+<footer><p><small>Proyecto académico: tienda simulada. Jean Yugsi - ESPE Sede Santo Domingo.</small></p></footer></body>
 </html>
